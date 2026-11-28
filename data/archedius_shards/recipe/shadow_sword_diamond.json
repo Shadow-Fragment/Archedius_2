@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "archedius_shards:divine_upgrade",
+  "base": "minecraft:diamond_sword",
+  "addition": "archedius_shards:shadow_fragment",
+  "result": {
+    "id": "minecraft:diamond_sword",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "ar_shadow": 1
+      },
+      "minecraft:item_model": "archedius_shards:shadow_sword",
+      "minecraft:item_name": {
+        "translate": "item.archedius_shards.shadow_sword"
+      },
+      "minecraft:rarity": "epic",
+      "minecraft:enchantment_glint_override": true
+    }
+  }
+}

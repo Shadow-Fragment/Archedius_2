@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:gold_ingot",
+    "B": "minecraft:netherite_scrap",
+    "C": "minecraft:diamond_block"
+  },
+  "result": {
+    "id": "archedius_shards:light_shard",
+    "count": 1
+  }
+}

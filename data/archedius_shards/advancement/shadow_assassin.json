@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:shadow_shard"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.shadow_assassin.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.shadow_assassin.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

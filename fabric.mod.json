@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "archedius_shards",
+	"version": "${version}",
+	"name": "Осколки Архедиуса",
+	"description": "Мод по книге «Осколки Архедиуса»: пять осколков бога, их силы, оружие и испытания.",
+	"authors": [
+		"Автор книги"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/archedius_shards/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ru.sudarev.archedius.ArchediusMod"
+		],
+		"client": [
+			"ru.sudarev.archedius.client.ArchediusModClient"
+		]
+	},
+	"mixins": [
+		"archedius_shards.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

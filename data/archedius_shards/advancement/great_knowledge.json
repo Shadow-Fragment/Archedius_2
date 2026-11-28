@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:knowledge_grimoire"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.great_knowledge.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.great_knowledge.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

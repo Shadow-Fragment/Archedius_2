@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "archedius_shards:shadow_shard",
+    "archedius_shards:light_shard",
+    "archedius_shards:blood_shard",
+    "archedius_shards:knowledge_shard",
+    "archedius_shards:color_shard"
+  ],
+  "result": {
+    "id": "archedius_shards:archedius_essence",
+    "count": 1
+  }
+}

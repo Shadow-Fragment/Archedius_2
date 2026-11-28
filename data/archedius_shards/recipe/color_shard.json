@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:lapis_lazuli",
+    "B": "#minecraft:dyes",
+    "C": "minecraft:diamond_block"
+  },
+  "result": {
+    "id": "archedius_shards:color_shard",
+    "count": 1
+  }
+}

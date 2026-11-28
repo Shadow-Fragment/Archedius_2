@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:archedius_essence"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.great_hope.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.great_hope.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

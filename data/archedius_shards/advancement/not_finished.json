@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:blood_fragment"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.not_finished.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.not_finished.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

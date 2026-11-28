@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:color_fragment"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.palette.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.palette.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

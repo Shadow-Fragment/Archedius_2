@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:light_shard"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.divine_light.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.divine_light.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

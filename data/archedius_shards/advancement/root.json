@@ -1,0 +1,21 @@
+{
+  "display": {
+    "icon": {
+      "id": "archedius_shards:archedius_essence"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.root.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.root.desc"
+    },
+    "background": "minecraft:gui/advancements/backgrounds/adventure",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

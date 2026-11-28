@@ -1,0 +1,23 @@
+{
+  "parent": "archedius_shards:root",
+  "display": {
+    "icon": {
+      "id": "archedius_shards:light_fragment"
+    },
+    "title": {
+      "translate": "advancement.archedius_shards.solar_bark.title"
+    },
+    "description": {
+      "translate": "advancement.archedius_shards.solar_bark.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
